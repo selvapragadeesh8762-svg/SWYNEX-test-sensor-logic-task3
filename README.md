@@ -1,4 +1,4 @@
-# SWYNEX Internship – Task 03: Test Sensor Logic
+# SWYNEX – Task 03: Test Sensor Logic
 
 ## Objective
 Test the supplied fictional sensor-monitor data for missing samples/required fields and values above the documented threshold.
