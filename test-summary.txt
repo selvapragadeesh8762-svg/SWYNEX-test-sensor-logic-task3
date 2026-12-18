@@ -1,0 +1,17 @@
+SWYNEX TASK 03 - TEST RESULTS
+Project: Test Sensor Logic
+Input: practice-data.csv (synthetic practice data)
+Records processed: 24
+Required fields: sample_id, timestamp, sensor, value, threshold, status
+Records flagged above threshold: 13
+Records with missing required fields in supplied dataset: 0
+Validation cases: 4 (see validation-results.csv)
+
+Rule used:
+- A record is NORMAL when all six required fields are present and value <= threshold.
+- A record is OUT_OF_RANGE when value > threshold.
+- A record is MISSING_REQUIRED_DATA when any required field is blank or missing.
+- An empty input is reported as MISSING_INPUT with zero processed records.
+
+Important assumption:
+The supplied data dictionary describes value and threshold only as fictional practice values and does not define engineering units or safe sensor ranges. Therefore, this test treats threshold as the upper limit solely for this exercise. It does not claim physical sensor safety or hardware accuracy.

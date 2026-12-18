@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept record; value 42 is not above threshold 60.,PASS: SAMPLE-0001 accepted as NORMAL (42 <= 60).,PASS,practice-data.csv SAMPLE-0001; sensor_test_results.csv row SAMPLE-0001.
+T02,Empty or missing input,Detect empty input and report no samples; do not invent records.,PASS: Empty input test returned 0 records and displayed MISSING_INPUT warning.,PASS,Synthetic test case EMPTY_INPUT; documented in README.
+T03,Constraint violation / out-of-range,Flag a record when value is greater than its threshold.,PASS: SAMPLE-0004 flagged OUT_OF_RANGE (87 > 48).,PASS,practice-data.csv SAMPLE-0004; sensor_test_results.csv row SAMPLE-0004.
+T04,Missing required field,Flag a sample with a missing required value; do not replace it with zero.,PASS: Synthetic record with blank value was flagged MISSING_REQUIRED_DATA; blank value preserved.,PASS,Synthetic test case MISSING_VALUE; documented in README.
